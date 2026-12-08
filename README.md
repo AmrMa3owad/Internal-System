@@ -1,5 +1,16 @@
 # MOHAMY PLUS — internal legal CRM backend
 
+[![Tests](https://github.com/AmrMa3owad/Internal-System/actions/workflows/tests.yml/badge.svg)](https://github.com/AmrMa3owad/Internal-System/actions/workflows/tests.yml)
+
+An internal CRM for a Cairo law practice, built on Google Apps Script, Google Sheets and Drive. It tracks leads, cases, documents, referral finances and reminders, in English and Arabic.
+
+**Highlights**
+
+- Fail-closed authorization with owner, lawyer and assistant roles and record-level access
+- Append-only audit log, optimistic concurrency checks and nightly backups with restore
+- WhatsApp, Messenger and Instagram inquiries become leads through a Cloudflare Worker that verifies webhook signatures
+- 187 automated checks run on every push against in-memory fakes of the Apps Script services
+
 This repository contains the internal Mohamy Plus legal CRM: the Stage 1 database foundation, the Stage 2 authorized application API, and the Stage 3 HTML Service web app. It contains no client data or credentials.
 
 ## Files
